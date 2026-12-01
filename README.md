@@ -1,0 +1,2 @@
+# Poker
+Statische Web-App. index.html ins GitHub-Repository hochladen, Settings → Pages → Deploy from a branch → main / root. Einzelspieler lokal, Multiplayer über PeerJS (öffentlicher Signalisierungsdienst, Internet erforderlich). Keine Echtgeldfunktion. Vereinfachte Setzregeln: Raise um 20, effektives All-in, keine Side Pots bei zwei Spielern. Computer nutzt einfache Heuristik. Host ist vertrauenswürdig; keine Anti-Cheat-Garantie. Keine Wiederverbindung nach Abbruch.
